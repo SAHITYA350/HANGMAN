@@ -1,4 +1,5 @@
 # 🎮 HANGMAN – The Ultimate Word Guessing Game
+<img width="1524" height="881" alt="image" src="https://github.com/user-attachments/assets/87be2888-0d08-493d-ad06-20a4e162b899" />
 
 A modern, incredibly fun Hangman game built with **React**, **TypeScript** and **Tone.js**. Features stunning animations, sound effects, multiple difficulty levels, and full responsive design for all devices.
 
